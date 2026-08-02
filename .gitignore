@@ -1,0 +1,35 @@
+# Node dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+npm-debug.log*
+
+# Production builds
+dist/
+frontend/dist/
+build/
+
+# Python cache & venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+venv/
+env/
+python/venv/
+
+# Uploads & temporary test outputs
+backend/uploads/*
+!backend/uploads/.gitkeep
+sample_data/*_cleaned.*
+
+# Environment variables
+.env
+backend/.env
+
+# IDE & OS files
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db

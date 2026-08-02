@@ -1,0 +1,12 @@
+{
+  "name": "ai-data-cleaning-platform-root",
+  "version": "1.0.0",
+  "description": "AI-Powered Data Processing & Reporting Platform Root",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend dev",
+    "start:python": "python python/app.py",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
